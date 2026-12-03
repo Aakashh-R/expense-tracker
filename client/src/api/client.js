@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "http://localhost:3000/api",
+  baseURL:https://expense-tracker-server-3h6x.onrender.com ,
   headers: { "Content-Type": "application/json" },
 });
 
